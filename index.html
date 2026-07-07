@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="DominicanBow — La plataforma definitiva de música dominicana. Descubre dembow, bachata, merengue y trap del corazón del Caribe.">
+  <meta name="keywords" content="música dominicana, dembow, bachata, merengue, trap dominicano, República Dominicana, El Alfa, Romeo Santos, RD music, dominicanbow">
+  <meta name="author" content="DominicanBow">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="es">
+  <meta name="revisit-after" content="7 days">
+  <meta name="theme-color" content="#002D62">
+  <meta name="copyright" content="DominicanBow 2025">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dominicanbow.github.io/">
+  <meta property="og:title" content="DominicanBow — Música Dominicana">
+  <meta property="og:description" content="La plataforma definitiva de música dominicana. Dembow, bachata, merengue y más.">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:site_name" content="DominicanBow">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DominicanBow — Música Dominicana">
+  <meta name="twitter:description" content="La plataforma definitiva de música dominicana.">
+  <link rel="canonical" href="https://dominicanbow.github.io/">
+  <title>DominicanBow | Música Dominicana en Tendencia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!--  NAVBAR  -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-music-note-beamed fs-4" style="color:#CE1126"></i>
+      <span class="brand-name">DOMINICAN<span class="brand-dot">BOW</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link-custom active" href="index.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="noticias.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="enlaces.html"><i class="bi bi-play-circle me-1"></i>Interés</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="contacto.html"><i class="bi bi-envelope me-1"></i>Contacto</a></li>
+        <li class="nav-item ms-1">
+          <a class="nav-link-custom nav-social" href="https://instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="bi bi-instagram"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://twitter.com" target="_blank" rel="noopener" title="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://youtube.com" target="_blank" rel="noopener" title="YouTube"><i class="bi bi-youtube"></i></a>
+        </li>
+        <li class="nav-item ms-2">
+          <button id="darkToggle" onclick="toggleDarkMode()">
+            <i class="bi bi-moon-stars-fill" id="dmIcon"></i>
+            <span id="dmLabel"> Modo Oscuro</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--  HERO CAROUSEL  -->
+<section id="heroSection">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active hero-slide" style="background-image:url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1400&auto=format&fit=crop&q=80')">
+        <div class="hero-caption">
+          <span class="hero-eyebrow">🔥 Tendencia #1 en RD</span>
+          <h1 class="hero-title">El Dembow<br>Conquista<br>El Mundo</h1>
+          <p class="hero-sub">El ritmo explosivo que nació en el barrio y llegó a todas partes</p>
+          <a href="noticias.html" class="btn btn-accent btn-pulse">Explorar Noticias <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item hero-slide" style="background-image:url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1400&auto=format&fit=crop&q=80')">
+        <div class="hero-caption">
+          <span class="hero-eyebrow">💙 Patrimonio de la Humanidad</span>
+          <h1 class="hero-title">La Bachata<br>Es Nuestra<br>Alma</h1>
+          <p class="hero-sub">Sentimiento puro del pueblo dominicano, ahora global</p>
+          <a href="enlaces.html" class="btn btn-light btn-pulse">Ver Videos <i class="bi bi-play-circle ms-1"></i></a>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item hero-slide" style="background-image:url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=1400&auto=format&fit=crop&q=80')">
+        <div class="hero-caption">
+          <span class="hero-eyebrow">🎺 Ritmo Nacional</span>
+          <h1 class="hero-title">Merengue<br>Tradición<br>Y Fuego</h1>
+          <p class="hero-sub">Las raíces que hacen bailar al Caribe desde siempre</p>
+          <a href="contacto.html" class="btn btn-warning btn-pulse text-dark fw-bold">Contáctanos <i class="bi bi-envelope ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!--  TAGLINE  -->
+<div class="tagline-strip text-center">
+  <i class="bi bi-stars text-warning me-2"></i>
+  <strong>"Donde late el ritmo del Caribe — El sonido que nos une"</strong>
+  <i class="bi bi-stars text-warning ms-2"></i>
+</div>
+
+<!--  GÉNEROS  -->
+<section class="section-generos section-pad">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="sec-label">Explora</span>
+      <h2 class="sec-title">Géneros <span class="text-accent">Dominicanos</span></h2>
+      <p class="sec-sub">Los ritmos que definen nuestra identidad musical · Haz clic para saber más</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
+        <div class="genre-card" onclick="showGenreModal('dembow')">
+          <div class="genre-thumb">
+            <img src="images/ElAlfa.jpg" alt="Dembow dominicano" loading="lazy">
+            <div class="genre-overlay"><i class="bi bi-play-circle-fill genre-play"></i></div>
+          </div>
+          <div class="genre-body">
+            <h5 class="genre-name">Dembow</h5>
+            <p class="genre-desc">El ritmo urbano más explosivo de RD</p>
+            <span class="genre-chip" style="background:#CE1126;color:#fff;">🔥 Trending</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
+        <div class="genre-card" onclick="showGenreModal('bachata')">
+          <div class="genre-thumb">
+            <img src="images/562e2a_d3ae90b70053472e84675063a9300edc~mv2.avif" alt="Bachata" loading="lazy">
+            <div class="genre-overlay"><i class="bi bi-play-circle-fill genre-play"></i></div>
+          </div>
+          <div class="genre-body">
+            <h5 class="genre-name">Bachata</h5>
+            <p class="genre-desc">Patrimonio Cultural de la Humanidad UNESCO</p>
+            <span class="genre-chip" style="background:#002D62;color:#fff;">💙 Clásico</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
+        <div class="genre-card" onclick="showGenreModal('merengue')">
+          <div class="genre-thumb">
+            <img src="images/OIP.webp" alt="Merengue" loading="lazy">
+            <div class="genre-overlay"><i class="bi bi-play-circle-fill genre-play"></i></div>
+          </div>
+          <div class="genre-body">
+            <h5 class="genre-name">Merengue</h5>
+            <p class="genre-desc">El baile nacional que mueve al mundo</p>
+            <span class="genre-chip" style="background:#FFB800;color:#000;">🎺 Nacional</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
+        <div class="genre-card" onclick="showGenreModal('trap')">
+          <div class="genre-thumb">
+            <img src="images/OIP (1).webp" alt="Trap RD" loading="lazy">
+            <div class="genre-overlay"><i class="bi bi-play-circle-fill genre-play"></i></div>
+          </div>
+          <div class="genre-body">
+            <h5 class="genre-name">Trap RD</h5>
+            <p class="genre-desc">La nueva generación del urbano dominicano</p>
+            <span class="genre-chip" style="background:#1a1a2e;color:#fff;">🎤 New Gen</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ TOP ARTISTAS + CANCIONES ═══════════════════════ -->
+<section class="section-pad" style="background:var(--c-bg)">
+  <div class="container">
+    <div class="row g-5">
+      <!-- TOP 10 ARTISTAS (Lista Ordenada) -->
+      <div class="col-lg-6 reveal">
+        <span class="sec-label">Rankings</span>
+        <h2 class="sec-title mb-1">Top <span class="text-accent">10 Artistas</span></h2>
+        <p class="sec-sub mb-4">Los dominicanos que marcan tendencia global</p>
+        <ol class="artist-ol">
+          <li class="artist-li">
+            <span class="artist-num">01</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">El Alfa "El Jefe"</div>
+              <div class="artist-genre-tag">Dembow · Santo Domingo</div>
+            </div>
+            <i class="bi bi-fire text-accent"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">02</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Romeo Santos</div>
+              <div class="artist-genre-tag">Bachata · New York / RD</div>
+            </div>
+            <i class="bi bi-heart-fill text-primary"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">03</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Natti Natasha</div>
+              <div class="artist-genre-tag">Trap / Pop · Santiago</div>
+            </div>
+            <i class="bi bi-star-fill text-warning"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">04</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Juan Luis Guerra</div>
+              <div class="artist-genre-tag">Merengue / Bachata · Santo Domingo</div>
+            </div>
+            <i class="bi bi-trophy-fill text-warning"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">05</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Tokischa</div>
+              <div class="artist-genre-tag">Dembow / Trap · Santo Domingo</div>
+            </div>
+            <i class="bi bi-lightning-fill text-warning"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">06</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Prince Royce</div>
+              <div class="artist-genre-tag">Bachata · New York / RD</div>
+            </div>
+            <i class="bi bi-music-note text-info"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">07</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Rochy RD</div>
+              <div class="artist-genre-tag">Dembow · San Pedro de Macorís</div>
+            </div>
+            <i class="bi bi-fire text-accent"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">08</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Chimbala</div>
+              <div class="artist-genre-tag">Dembow · La Romana</div>
+            </div>
+            <i class="bi bi-fire text-accent"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">09</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Bulin 47</div>
+              <div class="artist-genre-tag">Dembow · Santo Domingo</div>
+            </div>
+            <i class="bi bi-fire text-accent"></i>
+          </li>
+          <li class="artist-li">
+            <span class="artist-num">10</span>
+            <div class="flex-grow-1">
+              <div class="artist-name">Omega "El Fuerte"</div>
+              <div class="artist-genre-tag">Dembow · Santo Domingo</div>
+            </div>
+            <i class="bi bi-fire text-accent"></i>
+          </li>
+        </ol>
+      </div>
+
+      <!-- LO MÁS ESCUCHADO (Lista No Ordenada) -->
+      <div class="col-lg-6 reveal reveal-delay-2">
+        <span class="sec-label">Esta Semana</span>
+        <h2 class="sec-title mb-1">Lo Más <span class="text-accent">Escuchado</span></h2>
+        <p class="sec-sub mb-4">Las canciones que están pegando en RD ahora mismo</p>
+        <ul class="songs-ul">
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Gogo Dance</div>
+              <div class="song-artist">El Alfa ft. Cardi B</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>42M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Ella y Yo</div>
+              <div class="song-artist">Romeo Santos ft. Marc Anthony</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>38M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Sin Pijama</div>
+              <div class="song-artist">Becky G ft. Natti Natasha</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>35M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">La Mamá de la Mamá</div>
+              <div class="song-artist">El Alfa</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>31M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Propuesta Indecente</div>
+              <div class="song-artist">Romeo Santos</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>28M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">La Bilirrubina</div>
+              <div class="song-artist">Juan Luis Guerra</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>25M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Darte un Beso</div>
+              <div class="song-artist">Prince Royce</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>22M</span>
+          </li>
+          <li class="song-li">
+            <div class="song-num-icon"><i class="bi bi-music-note-beamed"></i></div>
+            <div class="flex-grow-1">
+              <div class="song-title">Coronao Now</div>
+              <div class="song-artist">El Alfa ft. Lil Pump</div>
+            </div>
+            <span class="song-streams"><i class="bi bi-headphones me-1"></i>19M</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ABOUT + ESTADÍSTICAS ═══════════════════════ -->
+<section class="section-pad" style="background:var(--c-bg2)">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?w=700&auto=format&fit=crop&q=80"
+             alt="Música Dominicana" class="about-img img-fluid shadow-lg w-100">
+      </div>
+      <div class="col-lg-7 reveal reveal-delay-2">
+        <span class="sec-label">Sobre Nosotros</span>
+        <h2 class="sec-title">Sobre <span class="text-accent">DominicanBow</span></h2>
+        <h5 class="text-muted fw-normal mb-3">Tu ventana al ritmo del Caribe 🇩🇴</h5>
+        <p>DominicanBow es la plataforma digital dedicada a celebrar y difundir la rica tradición musical de la República Dominicana. Desde los ritmos ancestrales del merengue hasta la explosión global del dembow, aquí encontrarás todo lo que necesitas saber sobre la música que nos define como pueblo.</p>
+        <p>Nuestra misión es conectar a los amantes de la música dominicana con los artistas, géneros, noticias y tendencias más relevantes del momento, tanto dentro como fuera de las fronteras de nuestra hermosa isla.</p>
+        <div class="row g-3 mt-2">
+          <div class="col-6 col-md-3">
+            <div class="stat-box">
+              <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+              <div class="stat-label">Artistas</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-box">
+              <div class="stat-number" data-count="4">4</div>
+              <div class="stat-label">Géneros</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-box">
+              <div class="stat-number" data-count="10000" data-suffix="+">10K+</div>
+              <div class="stat-label">Canciones</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-box">
+              <div class="stat-number" data-count="50" data-suffix="+">50+</div>
+              <div class="stat-label">Países</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<footer class="site-footer py-5">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="bi bi-music-note-beamed fs-3" style="color:#CE1126"></i>
+          <span class="footer-brand-text">DOMINICAN<span style="color:#CE1126">BOW</span></span>
+        </div>
+        <p class="footer-tagline">La plataforma definitiva de música dominicana. Dembow, bachata, merengue y mucho más. 🇩🇴</p>
+        <div class="mt-3">
+          <a href="https://facebook.com"  target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-instagram"></i></a>
+          <a href="https://twitter.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://youtube.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-youtube"></i></a>
+          <a href="https://tiktok.com"    target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Páginas</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="enlaces.html">Interés</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Géneros</p>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showGenreModal('dembow');return false;">Dembow</a></li>
+          <li><a href="#" onclick="showGenreModal('bachata');return false;">Bachata</a></li>
+          <li><a href="#" onclick="showGenreModal('merengue');return false;">Merengue</a></li>
+          <li><a href="#" onclick="showGenreModal('trap');return false;">Trap RD</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <p class="footer-heading">Boletín Musical</p>
+        <p style="font-size:0.85rem;opacity:.7;">Recibe las últimas noticias de RD directo en tu correo.</p>
+        <div class="input-group footer-newsletter">
+          <input type="email" class="form-control newsletter-input" placeholder="tucorreo@email.com">
+          <button class="btn btn-accent" onclick="subscribeNewsletter()" title="Suscribirse">
+            <i class="bi bi-send-fill"></i>
+          </button>
+        </div>
+        <div class="mt-3">
+          <a href="#" onclick="openPrivacyModal(event)" class="text-muted" style="font-size:0.82rem;">
+            <i class="bi bi-shield-check me-1"></i>Políticas de Privacidad
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr">
+    <p class="text-center footer-copyright mb-0">© 2025 <strong>DominicanBow</strong>. Todos los derechos reservados. Hecho con ❤️ para la música dominicana.</p>
+  </div>
+</footer>
+
+<!-- ═══════ MODAL: GÉNERO ═══════ -->
+<div class="modal fade" id="genreModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="genreModalTitle"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="genreModalBody" style="color:var(--c-text)"></div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="noticias.html" class="btn btn-accent">Ver Noticias <i class="bi bi-newspaper ms-1"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ MODAL: PRIVACIDAD ═══════ -->
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-shield-lock-fill me-2"></i>Políticas de Privacidad</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" style="color:var(--c-text)">
+        <h6>1. Recopilación de Información</h6>
+        <p>DominicanBow recopila únicamente la información necesaria para brindar nuestros servicios, incluyendo datos de contacto proporcionados voluntariamente a través de nuestros formularios.</p>
+        <h6>2. Uso de la Información</h6>
+        <p>La información recopilada se utiliza exclusivamente para:</p>
+        <ul>
+          <li>Responder consultas y mensajes de los usuarios</li>
+          <li>Enviar boletines informativos cuando el usuario se suscribe voluntariamente</li>
+          <li>Mejorar continuamente la experiencia en nuestra plataforma</li>
+        </ul>
+        <h6>3. Protección de Datos</h6>
+        <p>Nos comprometemos a proteger tu información personal y no la compartimos con terceros sin tu consentimiento expreso, excepto cuando sea requerido por ley.</p>
+        <h6>4. Cookies</h6>
+        <p>Utilizamos cookies para mejorar la experiencia de navegación, recordar preferencias del usuario (como el modo oscuro) y analizar el tráfico de la plataforma. Puedes desactivar las cookies en la configuración de tu navegador.</p>
+        <h6>5. Derechos del Usuario</h6>
+        <p>Tienes derecho a acceder, corregir o eliminar tus datos personales en cualquier momento contactándonos a través de nuestro formulario.</p>
+        <h6>6. Cambios en las Políticas</h6>
+        <p>DominicanBow se reserva el derecho de actualizar estas políticas cuando sea necesario. Los cambios serán notificados en esta página.</p>
+        <p class="text-muted small mt-3 mb-0">Última actualización: Enero 2025</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button class="btn btn-accent" onclick="acceptPrivacy()">Aceptar <i class="bi bi-check-circle ms-1"></i></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ TOAST ═══════ -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="liveToast" class="toast" role="alert">
+    <div class="toast-header toast-header-custom">
+      <i class="bi bi-music-note-beamed me-2"></i>
+      <strong class="me-auto">DominicanBow</strong>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body" id="toastMsg">¡Bienvenido a DominicanBow! 🎵</div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

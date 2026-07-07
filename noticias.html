@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Noticias de música dominicana — Dembow, Bachata, Merengue y Trap RD. Últimas noticias de DominicanBow.">
+  <meta name="keywords" content="noticias música dominicana, dembow noticias, bachata noticias, El Alfa, Romeo Santos">
+  <meta name="author" content="DominicanBow">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#002D62">
+  <meta property="og:title" content="Noticias — DominicanBow">
+  <meta property="og:description" content="Las últimas noticias de la música dominicana.">
+  <title>Noticias | DominicanBow</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-music-note-beamed fs-4" style="color:#CE1126"></i>
+      <span class="brand-name">DOMINICAN<span class="brand-dot">BOW</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link-custom" href="index.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+        <li class="nav-item"><a class="nav-link-custom active" href="noticias.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="enlaces.html"><i class="bi bi-play-circle me-1"></i>Interés</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="contacto.html"><i class="bi bi-envelope me-1"></i>Contacto</a></li>
+        <li class="nav-item ms-1">
+          <a class="nav-link-custom nav-social" href="https://instagram.com" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://twitter.com" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://youtube.com" target="_blank" rel="noopener"><i class="bi bi-youtube"></i></a>
+        </li>
+        <li class="nav-item ms-2">
+          <button id="darkToggle" onclick="toggleDarkMode()">
+            <i class="bi bi-moon-stars-fill" id="dmIcon"></i>
+            <span id="dmLabel"> Modo Oscuro</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-2">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active">Noticias</li>
+      </ol>
+    </nav>
+    <h1><i class="bi bi-newspaper me-2"></i>Noticias Musicales</h1>
+    <p>Lo último del mundo de la música dominicana</p>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- ARTICLES COLUMN -->
+      <div class="col-lg-8">
+
+        <!-- ARTÍCULO DESTACADO -->
+        <div class="news-card mb-4 reveal" style="border-left:4px solid var(--c-accent)">
+          <div class="news-img-wrap" style="height:280px">
+            <img class="news-img" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&auto=format&fit=crop&q=80" alt="El Alfa nuevo álbum">
+          </div>
+          <div class="news-body">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="news-cat">⭐ Destacado · Dembow</span>
+              <span class="badge bg-accent ms-auto">Nuevo</span>
+            </div>
+            <h4 class="news-title" style="font-size:1.3rem">El Alfa "El Jefe" lanza álbum que promete revolucionar el Dembow mundial</h4>
+            <p class="news-excerpt">El rey indiscutible del dembow dominicano sorprendió a todos con el anuncio de su álbum más ambicioso hasta la fecha. Con más de 20 tracks y colaboraciones con artistas de cuatro continentes, este proyecto marca un antes y un después en la historia del género urbano caribeño.</p>
+            <div class="d-flex align-items-center justify-content-between">
+              <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>15 Junio 2025 · <i class="bi bi-clock me-1 ms-1"></i>3 min lectura</span>
+              <button class="btn btn-sm btn-outline-accent" onclick="showAlert('¡Artículo completo próximamente disponible! Suscríbete al boletín para ser el primero en leerlo.','info')">
+                Leer más <i class="bi bi-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- GRID DE NOTICIAS -->
+        <div class="row g-4">
+          <div class="col-md-6 reveal reveal-delay-1">
+            <div class="news-card h-100">
+              <div class="news-img-wrap">
+                <img class="news-img" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&auto=format&fit=crop&q=80" alt="Romeo Santos">
+              </div>
+              <div class="news-body">
+                <div class="news-cat">💙 Bachata</div>
+                <h5 class="news-title">Romeo Santos anuncia la gira más grande de su carrera para 2025</h5>
+                <p class="news-excerpt">El "Rey de la Bachata" confirmó 45 fechas en América, Europa y Asia. Los boletos se agotaron en minutos en Estados Unidos.</p>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>10 Jun 2025</span>
+                  <button class="btn btn-sm btn-outline-accent" onclick="showAlert('Noticia completa próximamente. ¡Mantente al tanto!','info')">Leer <i class="bi bi-arrow-right ms-1"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal reveal-delay-2">
+            <div class="news-card h-100">
+              <div class="news-img-wrap">
+                <img class="news-img" src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=600&auto=format&fit=crop&q=80" alt="Dembow mundial">
+              </div>
+              <div class="news-body">
+                <div class="news-cat">🌍 Tendencias Globales</div>
+                <h5 class="news-title">El Dembow dominicano rompe récords en Spotify con 2 mil millones de streams</h5>
+                <p class="news-excerpt">Por primera vez en la historia, el dembow RD supera al reggaetón en cuanto a reproducciones mensuales en la plataforma en varios países de Europa.</p>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>28 May 2025</span>
+                  <button class="btn btn-sm btn-outline-accent" onclick="showAlert('¡Noticia completa próximamente!','info')">Leer <i class="bi bi-arrow-right ms-1"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal">
+            <div class="news-card h-100">
+              <div class="news-img-wrap">
+                <img class="news-img" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&auto=format&fit=crop&q=80" alt="Natti Natasha">
+              </div>
+              <div class="news-body">
+                <div class="news-cat">🎤 Trap / Pop</div>
+                <h5 class="news-title">Natti Natasha lanza álbum colaborativo con artistas de 3 continentes</h5>
+                <p class="news-excerpt">La diva dominicana confirma colaboraciones con artistas de España, México, Colombia, Nigeria y Estados Unidos en su próximo proyecto discográfico.</p>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>20 May 2025</span>
+                  <button class="btn btn-sm btn-outline-accent" onclick="showAlert('¡Noticia completa próximamente!','info')">Leer <i class="bi bi-arrow-right ms-1"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal reveal-delay-1">
+            <div class="news-card h-100">
+              <div class="news-img-wrap">
+                <img class="news-img" src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600&auto=format&fit=crop&q=80" alt="Juan Luis Guerra">
+              </div>
+              <div class="news-body">
+                <div class="news-cat">🎺 Merengue</div>
+                <h5 class="news-title">Juan Luis Guerra celebra 40 años de trayectoria con especial en HBO</h5>
+                <p class="news-excerpt">El ícono de la música dominicana tendrá un documental exclusivo que repasará su carrera desde sus inicios hasta la actualidad, con testimonios de artistas internacionales.</p>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>5 May 2025</span>
+                  <button class="btn btn-sm btn-outline-accent" onclick="showAlert('¡Noticia completa próximamente!','info')">Leer <i class="bi bi-arrow-right ms-1"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 reveal">
+            <div class="news-card">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <div class="news-img-wrap h-100" style="min-height:200px">
+                    <img class="news-img h-100" src="https://images.unsplash.com/photo-1501386761578-eaa54b3e5dd7?w=500&auto=format&fit=crop&q=80" alt="Tokischa Latin Grammy">
+                  </div>
+                </div>
+                <div class="col-md-8">
+                  <div class="news-body">
+                    <div class="news-cat">🏆 Premios</div>
+                    <h5 class="news-title">Tokischa, nominada a 4 categorías en los Latin Grammy 2025, representando la nueva RD</h5>
+                    <p class="news-excerpt">La artista dominicana más disruptiva del momento recibe múltiples nominaciones en los Latin Grammy, incluyendo Artista Revelación y Mejor Álbum Urbano. Una victoria para la nueva generación de la música dominicana que está rompiendo todos los esquemas.</p>
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                      <span class="news-meta"><i class="bi bi-calendar3 me-1"></i>1 Abr 2025 · <i class="bi bi-eye me-1 ms-1"></i>24.8K vistas</span>
+                      <button class="btn btn-sm btn-accent" onclick="showAlert('¡Artículo completo próximamente! Suscríbete al boletín.','info')">Leer más completo <i class="bi bi-arrow-right ms-1"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /col-lg-8 -->
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+        <!-- Categorías -->
+        <div class="sidebar-box reveal">
+          <h6><i class="bi bi-grid me-1"></i>Categorías</h6>
+          <a class="sidebar-link" href="#"><i class="bi bi-fire text-accent me-2"></i>Dembow <span class="ms-auto badge bg-accent">12</span></a>
+          <a class="sidebar-link" href="#"><i class="bi bi-heart-fill text-primary me-2"></i>Bachata <span class="ms-auto badge bg-primary">9</span></a>
+          <a class="sidebar-link" href="#"><i class="bi bi-music-note-list text-warning me-2"></i>Merengue <span class="ms-auto badge bg-warning text-dark">7</span></a>
+          <a class="sidebar-link" href="#"><i class="bi bi-mic-fill me-2"></i>Trap RD <span class="ms-auto badge bg-dark">5</span></a>
+          <a class="sidebar-link" href="#"><i class="bi bi-trophy-fill text-warning me-2"></i>Premios <span class="ms-auto badge bg-secondary">4</span></a>
+          <a class="sidebar-link" href="#"><i class="bi bi-globe me-2"></i>Tendencias Globales <span class="ms-auto badge bg-secondary">6</span></a>
+        </div>
+
+        <!-- Más leídos -->
+        <div class="sidebar-box reveal reveal-delay-1">
+          <h6><i class="bi bi-bar-chart-fill me-1"></i>Más Leídos</h6>
+          <a class="sidebar-link" href="#"><i class="bi bi-chevron-right text-accent me-1"></i>El Alfa bate récords en Billboard</a>
+          <a class="sidebar-link" href="#"><i class="bi bi-chevron-right text-accent me-1"></i>Bachata declarada Patrimonio UNESCO</a>
+          <a class="sidebar-link" href="#"><i class="bi bi-chevron-right text-accent me-1"></i>Top 10 mejores Dembowseros 2025</a>
+          <a class="sidebar-link" href="#"><i class="bi bi-chevron-right text-accent me-1"></i>Romeo Santos supera 10B en Spotify</a>
+          <a class="sidebar-link" href="#"><i class="bi bi-chevron-right text-accent me-1"></i>Los mejores merengues de la historia</a>
+        </div>
+
+        <!-- Tags -->
+        <div class="sidebar-box reveal reveal-delay-2">
+          <h6><i class="bi bi-tags-fill me-1"></i>Etiquetas</h6>
+          <div class="mt-2">
+            <a href="#" class="tag-chip">Dembow</a>
+            <a href="#" class="tag-chip">Bachata</a>
+            <a href="#" class="tag-chip">El Alfa</a>
+            <a href="#" class="tag-chip">Romeo Santos</a>
+            <a href="#" class="tag-chip">Merengue</a>
+            <a href="#" class="tag-chip">Trap RD</a>
+            <a href="#" class="tag-chip">Natti Natasha</a>
+            <a href="#" class="tag-chip">Tokischa</a>
+            <a href="#" class="tag-chip">Juan Luis Guerra</a>
+            <a href="#" class="tag-chip">Spotify</a>
+            <a href="#" class="tag-chip">Latin Grammy</a>
+            <a href="#" class="tag-chip">RD Music</a>
+          </div>
+        </div>
+
+        <!-- Newsletter en sidebar -->
+        <div class="sidebar-box reveal reveal-delay-3" style="background:linear-gradient(135deg,var(--c-primary),var(--c-accent));color:#fff;border:none">
+          <h6 style="color:#fff;border-color:rgba(255,255,255,0.3)"><i class="bi bi-envelope-fill me-2"></i>Boletín Semanal</h6>
+          <p style="font-size:0.85rem;opacity:.85;margin-bottom:1rem">Recibe las noticias más importantes cada semana.</p>
+          <input type="email" class="form-control newsletter-input mb-2" placeholder="tucorreo@email.com" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff">
+          <button class="btn w-100" onclick="subscribeNewsletter()" style="background:#fff;color:var(--c-primary);font-weight:700;border-radius:8px">
+            <i class="bi bi-send me-1"></i>Suscribirme
+          </button>
+        </div>
+      </div><!-- /sidebar -->
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer py-5">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="bi bi-music-note-beamed fs-3" style="color:#CE1126"></i>
+          <span class="footer-brand-text">DOMINICAN<span style="color:#CE1126">BOW</span></span>
+        </div>
+        <p class="footer-tagline">La plataforma definitiva de música dominicana. 🇩🇴</p>
+        <div class="mt-3">
+          <a href="https://facebook.com"  target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-instagram"></i></a>
+          <a href="https://twitter.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://youtube.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-youtube"></i></a>
+          <a href="https://tiktok.com"    target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Páginas</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="enlaces.html">Interés</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Géneros</p>
+        <ul class="footer-links">
+          <li><a href="#">Dembow</a></li>
+          <li><a href="#">Bachata</a></li>
+          <li><a href="#">Merengue</a></li>
+          <li><a href="#">Trap RD</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <p class="footer-heading">Boletín Musical</p>
+        <p style="font-size:0.85rem;opacity:.7;">Recibe las últimas noticias de RD.</p>
+        <div class="input-group footer-newsletter">
+          <input type="email" class="form-control newsletter-input" placeholder="tucorreo@email.com">
+          <button class="btn btn-accent" onclick="subscribeNewsletter()"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="mt-3">
+          <a href="#" onclick="openPrivacyModal(event)" class="text-muted" style="font-size:0.82rem;">
+            <i class="bi bi-shield-check me-1"></i>Políticas de Privacidad
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr">
+    <p class="text-center footer-copyright mb-0">© 2025 <strong>DominicanBow</strong>. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- MODAL PRIVACIDAD -->
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-shield-lock-fill me-2"></i>Políticas de Privacidad</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" style="color:var(--c-text)">
+        <h6>1. Recopilación de Información</h6>
+        <p>DominicanBow recopila únicamente la información necesaria para brindar nuestros servicios.</p>
+        <h6>2. Protección de Datos</h6>
+        <p>Nos comprometemos a proteger tu información personal y no la compartimos con terceros sin consentimiento.</p>
+        <h6>3. Cookies</h6>
+        <p>Utilizamos cookies para mejorar la experiencia de navegación y recordar preferencias del usuario.</p>
+        <h6>4. Derechos del Usuario</h6>
+        <p>Tienes derecho a acceder, corregir o eliminar tus datos personales en cualquier momento.</p>
+        <p class="text-muted small mb-0">Última actualización: Enero 2025</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button class="btn btn-accent" onclick="acceptPrivacy()">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="liveToast" class="toast" role="alert">
+    <div class="toast-header toast-header-custom">
+      <i class="bi bi-music-note-beamed me-2"></i>
+      <strong class="me-auto">DominicanBow</strong>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body" id="toastMsg"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

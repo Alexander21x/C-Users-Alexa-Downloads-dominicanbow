@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contáctanos — DominicanBow. Envíanos tu mensaje y te responderemos pronto.">
+  <meta name="keywords" content="contacto dominicanbow, música dominicana contacto">
+  <meta name="author" content="DominicanBow">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#002D62">
+  <title>Contacto | DominicanBow</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-music-note-beamed fs-4" style="color:#CE1126"></i>
+      <span class="brand-name">DOMINICAN<span class="brand-dot">BOW</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link-custom" href="index.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="noticias.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+        <li class="nav-item"><a class="nav-link-custom" href="enlaces.html"><i class="bi bi-play-circle me-1"></i>Interés</a></li>
+        <li class="nav-item"><a class="nav-link-custom active" href="contacto.html"><i class="bi bi-envelope me-1"></i>Contacto</a></li>
+        <li class="nav-item ms-1">
+          <a class="nav-link-custom nav-social" href="https://instagram.com" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://twitter.com" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom nav-social" href="https://youtube.com" target="_blank" rel="noopener"><i class="bi bi-youtube"></i></a>
+        </li>
+        <li class="nav-item ms-2">
+          <button id="darkToggle" onclick="toggleDarkMode()">
+            <i class="bi bi-moon-stars-fill" id="dmIcon"></i>
+            <span id="dmLabel"> Modo Oscuro</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-2">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumb-item active">Contacto</li>
+      </ol>
+    </nav>
+    <h1><i class="bi bi-envelope-fill me-2"></i>Contáctenos</h1>
+    <p>¿Tienes alguna pregunta o sugerencia? Estamos aquí para escucharte 🎵</p>
+  </div>
+</section>
+
+<!-- CONTACT CONTENT -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- FORMULARIO -->
+      <div class="col-lg-7 reveal">
+        <div class="contact-card">
+          <h3 class="sec-title mb-1">Envíanos un <span class="text-accent">Mensaje</span></h3>
+          <p class="text-muted mb-4" style="font-size:0.9rem">Completa el formulario y te responderemos en menos de 24 horas.</p>
+
+          <!-- Éxito (oculto inicialmente) -->
+          <div id="formOK" class="d-none text-center py-5">
+            <div style="font-size:4rem">🎵</div>
+            <h4 class="mt-3">¡Mensaje Enviado!</h4>
+            <p class="text-muted">Gracias por contactarnos. Te responderemos muy pronto.</p>
+            <a href="index.html" class="btn btn-accent mt-2">Volver al Inicio</a>
+          </div>
+
+          <!-- Formulario -->
+          <form id="contactForm" onsubmit="submitContactForm(event)" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="cName"><i class="bi bi-person-fill me-1 text-accent"></i>Nombre completo *</label>
+                <input type="text" class="form-control" id="cName" placeholder="Tu nombre" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="cEmail"><i class="bi bi-envelope-fill me-1 text-accent"></i>Correo electrónico *</label>
+                <input type="email" class="form-control" id="cEmail" placeholder="tucorreo@email.com" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cSubject"><i class="bi bi-chat-dots-fill me-1 text-accent"></i>Asunto</label>
+                <input type="text" class="form-control" id="cSubject" placeholder="¿Sobre qué quieres escribirnos?">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cTopic"><i class="bi bi-music-note me-1 text-accent"></i>Tema de interés</label>
+                <select class="form-select" id="cTopic">
+                  <option value="">Selecciona un tema...</option>
+                  <option>Dembow</option>
+                  <option>Bachata</option>
+                  <option>Merengue</option>
+                  <option>Trap RD</option>
+                  <option>Sugerencia de artista</option>
+                  <option>Colaboración / Prensa</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cMessage"><i class="bi bi-pencil-fill me-1 text-accent"></i>Mensaje *</label>
+                <textarea class="form-control" id="cMessage" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check mb-3">
+                  <input type="checkbox" class="form-check-input" id="privacyCheck" required>
+                  <label class="form-check-label" for="privacyCheck" style="font-size:0.85rem">
+                    Acepto las <a href="#" onclick="openPrivacyModal(event)" class="text-accent">Políticas de Privacidad</a>
+                  </label>
+                </div>
+                <div class="d-flex gap-3 flex-wrap">
+                  <button type="submit" class="btn btn-accent px-4">
+                    <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                  </button>
+                  <!-- BOTÓN MAILTO -->
+                  <a href="mailto:info@dominicanbow.com?subject=Contacto DominicanBow&body=Hola,%20me%20gustar%C3%ADa%20contactarlos%20sobre..."
+                     class="mailto-btn">
+                    <i class="bi bi-envelope-arrow-up-fill"></i>
+                    Enviar por Email
+                  </a>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- INFO DE CONTACTO -->
+      <div class="col-lg-5">
+        <div class="reveal reveal-delay-2 mb-4">
+          <span class="sec-label">Información</span>
+          <h3 class="sec-title mb-4">Cómo <span class="text-accent">Encontrarnos</span></h3>
+
+          <div class="contact-info-item">
+            <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="info-text">
+              <h6>Ubicación</h6>
+              <p>Santo Domingo, República Dominicana 🇩🇴</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div class="info-text">
+              <h6>Correo Electrónico</h6>
+              <p><a href="mailto:info@dominicanbow.com" class="text-accent">info@dominicanbow.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div class="info-text">
+              <h6>Teléfono</h6>
+              <p>+1 (809) 555-0199</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon"><i class="bi bi-clock-fill"></i></div>
+            <div class="info-text">
+              <h6>Horario de Atención</h6>
+              <p>Lun–Vie: 9:00 AM – 6:00 PM<br>Sáb: 10:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- REDES SOCIALES -->
+        <div class="contact-card reveal reveal-delay-3">
+          <h6 class="fw-bold mb-3"><i class="bi bi-share-fill me-2 text-accent"></i>Síguenos en Redes</h6>
+          <div class="d-flex flex-column gap-2">
+            <a href="https://instagram.com" target="_blank" rel="noopener"
+               class="d-flex align-items-center gap-3 p-2 rounded text-decoration-none"
+               style="transition:all .3s;border:1px solid var(--c-border)"
+               onmouseover="this.style.borderColor='#CE1126'" onmouseout="this.style.borderColor='var(--c-border)'">
+              <i class="bi bi-instagram fs-4" style="color:#E1306C"></i>
+              <div><div class="fw-600" style="font-size:.9rem;color:var(--c-text)">Instagram</div><div class="text-muted" style="font-size:.8rem">@dominicanbow</div></div>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener"
+               class="d-flex align-items-center gap-3 p-2 rounded text-decoration-none"
+               style="transition:all .3s;border:1px solid var(--c-border)"
+               onmouseover="this.style.borderColor='#CE1126'" onmouseout="this.style.borderColor='var(--c-border)'">
+              <i class="bi bi-twitter-x fs-4" style="color:var(--c-text)"></i>
+              <div><div class="fw-600" style="font-size:.9rem;color:var(--c-text)">Twitter / X</div><div class="text-muted" style="font-size:.8rem">@dominicanbow</div></div>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener"
+               class="d-flex align-items-center gap-3 p-2 rounded text-decoration-none"
+               style="transition:all .3s;border:1px solid var(--c-border)"
+               onmouseover="this.style.borderColor='#CE1126'" onmouseout="this.style.borderColor='var(--c-border)'">
+              <i class="bi bi-youtube fs-4" style="color:#FF0000"></i>
+              <div><div class="fw-600" style="font-size:.9rem;color:var(--c-text)">YouTube</div><div class="text-muted" style="font-size:.8rem">DominicanBow Oficial</div></div>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener"
+               class="d-flex align-items-center gap-3 p-2 rounded text-decoration-none"
+               style="transition:all .3s;border:1px solid var(--c-border)"
+               onmouseover="this.style.borderColor='#CE1126'" onmouseout="this.style.borderColor='var(--c-border)'">
+              <i class="bi bi-tiktok fs-4" style="color:var(--c-text)"></i>
+              <div><div class="fw-600" style="font-size:.9rem;color:var(--c-text)">TikTok</div><div class="text-muted" style="font-size:.8rem">@dominicanbow</div></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer py-5">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="bi bi-music-note-beamed fs-3" style="color:#CE1126"></i>
+          <span class="footer-brand-text">DOMINICAN<span style="color:#CE1126">BOW</span></span>
+        </div>
+        <p class="footer-tagline">La plataforma definitiva de música dominicana. 🇩🇴</p>
+        <div class="mt-3">
+          <a href="https://facebook.com"  target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-instagram"></i></a>
+          <a href="https://twitter.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://youtube.com"   target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-youtube"></i></a>
+          <a href="https://tiktok.com"    target="_blank" rel="noopener" class="social-icon-ft"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Páginas</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="enlaces.html">Interés</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="footer-heading">Géneros</p>
+        <ul class="footer-links">
+          <li><a href="#">Dembow</a></li>
+          <li><a href="#">Bachata</a></li>
+          <li><a href="#">Merengue</a></li>
+          <li><a href="#">Trap RD</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <p class="footer-heading">Boletín Musical</p>
+        <p style="font-size:0.85rem;opacity:.7;">Recibe las últimas noticias de RD.</p>
+        <div class="input-group footer-newsletter">
+          <input type="email" class="form-control newsletter-input" placeholder="tucorreo@email.com">
+          <button class="btn btn-accent" onclick="subscribeNewsletter()"><i class="bi bi-send-fill"></i></button>
+        </div>
+        <div class="mt-3">
+          <a href="#" onclick="openPrivacyModal(event)" class="text-muted" style="font-size:0.82rem;">
+            <i class="bi bi-shield-check me-1"></i>Políticas de Privacidad
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr">
+    <p class="text-center footer-copyright mb-0">© 2025 <strong>DominicanBow</strong>. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- MODAL PRIVACIDAD -->
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-shield-lock-fill me-2"></i>Políticas de Privacidad</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" style="color:var(--c-text)">
+        <h6>1. Recopilación de Información</h6>
+        <p>DominicanBow recopila únicamente la información necesaria para brindar nuestros servicios, incluyendo datos de contacto proporcionados voluntariamente.</p>
+        <h6>2. Uso de la Información</h6>
+        <ul><li>Responder consultas de los usuarios</li><li>Enviar boletines cuando el usuario se suscribe voluntariamente</li><li>Mejorar la experiencia en nuestra plataforma</li></ul>
+        <h6>3. Protección de Datos</h6>
+        <p>No compartimos tu información personal con terceros sin tu consentimiento.</p>
+        <h6>4. Cookies</h6>
+        <p>Usamos cookies para recordar preferencias como el modo oscuro.</p>
+        <h6>5. Derechos del Usuario</h6>
+        <p>Puedes acceder, corregir o eliminar tus datos contactándonos.</p>
+        <p class="text-muted small mb-0">Última actualización: Enero 2025</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button class="btn btn-accent" onclick="acceptPrivacy()">Aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="liveToast" class="toast" role="alert">
+    <div class="toast-header toast-header-custom">
+      <i class="bi bi-music-note-beamed me-2"></i>
+      <strong class="me-auto">DominicanBow</strong>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body" id="toastMsg"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

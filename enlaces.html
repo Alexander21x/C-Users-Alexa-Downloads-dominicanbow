@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enlances de Interés — Videos y ubicaciones de música dominicana. DominicanBow.">
+  <meta name="keywords" content="videos música dominicana, YouTube dembow bachata, mapa Santo Domingo música">
+  <meta name="author" content="DominicanBow">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#002D62">
+  <title>Interés | DominicanBow</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-music-note-beamed fs-4" style="color:#CE1126"></i>
+        <span class="brand-name">DOMINICAN<span class="brand-dot">BOW</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link-custom" href="index.html"><i
+                class="bi bi-house-fill me-1"></i>Inicio</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="noticias.html"><i
+                class="bi bi-newspaper me-1"></i>Noticias</a></li>
+          <li class="nav-item"><a class="nav-link-custom active" href="enlaces.html"><i
+                class="bi bi-play-circle me-1"></i>Interés</a></li>
+          <li class="nav-item"><a class="nav-link-custom" href="contacto.html"><i
+                class="bi bi-envelope me-1"></i>Contacto</a></li>
+          <li class="nav-item ms-1">
+            <a class="nav-link-custom nav-social" href="https://instagram.com" target="_blank" rel="noopener"><i
+                class="bi bi-instagram"></i></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom nav-social" href="https://twitter.com" target="_blank" rel="noopener"><i
+                class="bi bi-twitter-x"></i></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link-custom nav-social" href="https://youtube.com" target="_blank" rel="noopener"><i
+                class="bi bi-youtube"></i></a>
+          </li>
+          <li class="nav-item ms-2">
+            <button id="darkToggle" onclick="toggleDarkMode()">
+              <i class="bi bi-moon-stars-fill" id="dmIcon"></i>
+              <span id="dmLabel"> Modo Oscuro</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb justify-content-center">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active">Interés</li>
+        </ol>
+      </nav>
+      <h1><i class="bi bi-play-circle me-2"></i>Enlances de Interés</h1>
+      <p>Videos, música y ubicaciones relacionadas con la escena dominicana</p>
+    </div>
+  </section>
+
+  <!-- YOUTUBE VIDEOS -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="sec-label">YouTube</span>
+        <h2 class="sec-title">Videos <span class="text-accent">Destacados</span></h2>
+        <p class="sec-sub">Los mejores videos de música dominicana que debes ver</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Video 1 — Romeo Santos -->
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/QFs3PIZb3js?si=AnR_0JUkKHVOl8ht"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>Romeo Santos — Propuesta Indecente</h6>
+              <p><i class="bi bi-music-note me-1 text-primary"></i>Bachata · Más de 1.5B de views</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 2 — El Alfa -->
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/sXbRLyzgHjc?si=bBNcnZ37qDx-iEZq"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>El Alfa — Coronao Now ft. Lil Pump</h6>
+              <p><i class="bi bi-fire me-1" style="color:#CE1126"></i>Dembow · Hit mundial 2019</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 3 — Juan Luis Guerra -->
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/K8PpV3yK5iA?si=fIOtesvENm8t1R45"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>Juan Luis Guerra — La Bilirrubina</h6>
+              <p><i class="bi bi-music-note-list me-1 text-warning"></i>Merengue · Clásico inmortal</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 4 — Natti Natasha -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/GRzIgu_n0yw?si=4e7MOfrjAA_mYMNX"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>Natti Natasha — Oh daddy</h6>
+              <p><i class="bi bi-star me-1 text-warning"></i>Trap / Pop · Éxito Mundial</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 5 — Prince Royce -->
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/bdOXnTbyk0g?si=otA1R03MHL-0YaMe"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>Prince Royce — Darte un Beso</h6>
+              <p><i class="bi bi-heart me-1 text-primary"></i>Bachata · Romántico y pegajoso</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 6 — Junaa -->
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+          <div class="video-card">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/Z4lvKBg18es?si=R_SYu0RalvtpFzSL"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+              <h6>Junaa — Envenenau</h6>
+              <p><i class="bi bi-lightning me-1 text-warning"></i>Trap RD · La nueva generación</p>
+            </div>
+          </div>
+        </div>
+      </div><!-- /row videos -->
+    </div>
+  </section>
+
+  <!-- GOOGLE MAPS -->
+  <section class="section-pad" style="background:var(--c-bg2)">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="sec-label">Ubicaciones</span>
+        <h2 class="sec-title">La Escena Musical de <span class="text-accent">RD</span></h2>
+        <p class="sec-sub">Explora los lugares clave de la música dominicana en el mapa</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Mapa Principal: Santo Domingo -->
+        <div class="col-lg-8 reveal">
+          <div class="map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60722.31063660756!2d-69.98945845!3d18.47644035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea562072c0f567d%3A0xfa6e7d2bdaa99e7a!2sSanto%20Domingo%2C%20Dominican%20Republic!5e0!3m2!1sen!2sus!4v1704067200000!5m2!1sen!2sus"
+              width="100%" height="400" style="border:0;display:block" allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Santo Domingo, RD">
+            </iframe>
+            <div class="map-info">
+              <h5><i class="bi bi-geo-alt-fill text-accent me-2"></i>Santo Domingo — Capital Musical de RD</h5>
+              <p>La cuna del dembow y la bachata moderna. Aquí nacieron los artistas que hoy suenan en todo el mundo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa Secundario: Santiago -->
+        <div class="col-lg-4 reveal reveal-delay-2">
+          <div class="map-card mb-4">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60469.19316337636!2d-70.72026245!3d19.45040635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eb1cf6d0ce4d2d1%3A0x4c4cf4082fc21b48!2sSantiago%20de%20los%20Caballeros%2C%20Dominican%20Republic!5e0!3m2!1sen!2sus!4v1704067200001!5m2!1sen!2sus"
+              width="100%" height="200" style="border:0;display:block" allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Santiago, RD">
+            </iframe>
+            <div class="map-info" style="padding:0.8rem 1rem">
+              <h5 style="font-size:1rem"><i class="bi bi-geo-alt-fill text-accent me-1"></i>Santiago de los Caballeros
+              </h5>
+              <p style="font-size:0.82rem">Ciudad de merengue y artistas como Natti Natasha. Corazón cultural del Cibao.
+              </p>
+            </div>
+          </div>
+
+          <!-- Datos de interés -->
+          <div class="contact-card">
+            <h6 class="fw-bold mb-3"><i class="bi bi-info-circle-fill text-accent me-2"></i>Datos de la Escena RD</h6>
+            <ul class="list-unstyled mb-0" style="font-size:0.87rem">
+              <li class="mb-2 d-flex gap-2"><i class="bi bi-check-circle-fill text-accent mt-1"></i><span><strong>Santo
+                    Domingo:</strong> Capital del dembow y la bachata moderna</span></li>
+              <li class="mb-2 d-flex gap-2"><i
+                  class="bi bi-check-circle-fill text-accent mt-1"></i><span><strong>Santiago:</strong> Cuna del
+                  merengue y la trova dominicana</span></li>
+              <li class="mb-2 d-flex gap-2"><i class="bi bi-check-circle-fill text-accent mt-1"></i><span><strong>La
+                    Romana:</strong> Origen de artistas como Chimbala</span></li>
+              <li class="d-flex gap-2"><i class="bi bi-check-circle-fill text-accent mt-1"></i><span><strong>San
+                    Pedro:</strong> Zona de artistas urbanos emergentes</span></li>
+            </ul>
+          </div>
+        </div>
+      </div><!-- /row mapas -->
+    </div>
+  </section>
+
+  <!-- LINKS EXTERNOS -->
+  <section class="section-pad" style="background:var(--c-bg)">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="sec-label">Recursos</span>
+        <h2 class="sec-title">Más <span class="text-accent">Recursos</span></h2>
+        <p class="sec-sub">Plataformas y sitios para explorar más música dominicana</p>
+      </div>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-3 col-lg-2 reveal text-center">
+          <a href="https://open.spotify.com" target="_blank" rel="noopener"
+            class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='#1DB954'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-spotify fs-2" style="color:#1DB954"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">Spotify</div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 reveal reveal-delay-1 text-center">
+          <a href="https://youtube.com" target="_blank" rel="noopener" class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='#FF0000'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-youtube fs-2" style="color:#FF0000"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">YouTube</div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 reveal reveal-delay-2 text-center">
+          <a href="https://soundcloud.com" target="_blank" rel="noopener"
+            class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='#FF5500'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-soundwave fs-2" style="color:#FF5500"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">SoundCloud</div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 reveal reveal-delay-3 text-center">
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='var(--c-text)'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-tiktok fs-2" style="color:var(--c-text)"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">TikTok</div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 reveal text-center">
+          <a href="https://apple.com/music" target="_blank" rel="noopener"
+            class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='#FC3C44'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-apple fs-2" style="color:var(--c-text)"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">Apple Music</div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 reveal reveal-delay-1 text-center">
+          <a href="https://instagram.com" target="_blank" rel="noopener"
+            class="d-block p-3 rounded text-decoration-none"
+            style="background:var(--c-bg2);border:1px solid var(--c-border);transition:all .3s"
+            onmouseover="this.style.borderColor='#E1306C'" onmouseout="this.style.borderColor='var(--c-border)'">
+            <i class="bi bi-instagram fs-2" style="color:#E1306C"></i>
+            <div style="font-size:.82rem;margin-top:.4rem;color:var(--c-text);font-weight:600">Instagram</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer py-5">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <i class="bi bi-music-note-beamed fs-3" style="color:#CE1126"></i>
+            <span class="footer-brand-text">DOMINICAN<span style="color:#CE1126">BOW</span></span>
+          </div>
+          <p class="footer-tagline">La plataforma definitiva de música dominicana. 🇩🇴</p>
+          <div class="mt-3">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-icon-ft"><i
+                class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-ft"><i
+                class="bi bi-instagram"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-ft"><i
+                class="bi bi-twitter-x"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="social-icon-ft"><i
+                class="bi bi-youtube"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-icon-ft"><i
+                class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2">
+          <p class="footer-heading">Páginas</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="enlaces.html">Interés</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <p class="footer-heading">Géneros</p>
+          <ul class="footer-links">
+            <li><a href="#">Dembow</a></li>
+            <li><a href="#">Bachata</a></li>
+            <li><a href="#">Merengue</a></li>
+            <li><a href="#">Trap RD</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <p class="footer-heading">Boletín Musical</p>
+          <p style="font-size:0.85rem;opacity:.7;">Recibe las últimas noticias de RD.</p>
+          <div class="input-group footer-newsletter">
+            <input type="email" class="form-control newsletter-input" placeholder="tucorreo@email.com">
+            <button class="btn btn-accent" onclick="subscribeNewsletter()"><i class="bi bi-send-fill"></i></button>
+          </div>
+          <div class="mt-3">
+            <a href="#" onclick="openPrivacyModal(event)" class="text-muted" style="font-size:0.82rem;">
+              <i class="bi bi-shield-check me-1"></i>Políticas de Privacidad
+            </a>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-hr">
+      <p class="text-center footer-copyright mb-0">© 2025 <strong>DominicanBow</strong>. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL PRIVACIDAD -->
+  <div class="modal fade" id="privacyModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-shield-lock-fill me-2"></i>Políticas de Privacidad</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" style="color:var(--c-text)">
+          <h6>1. Recopilación de Información</h6>
+          <p>DominicanBow recopila únicamente la información necesaria para brindar nuestros servicios.</p>
+          <h6>2. Protección de Datos</h6>
+          <p>No compartimos tu información personal con terceros sin tu consentimiento.</p>
+          <h6>3. Cookies</h6>
+          <p>Usamos cookies para recordar preferencias del usuario.</p>
+          <p class="text-muted small mb-0">Última actualización: Enero 2025</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button class="btn btn-accent" onclick="acceptPrivacy()">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+    <div id="liveToast" class="toast" role="alert">
+      <div class="toast-header toast-header-custom">
+        <i class="bi bi-music-note-beamed me-2"></i>
+        <strong class="me-auto">DominicanBow</strong>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+      </div>
+      <div class="toast-body" id="toastMsg"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
